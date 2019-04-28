@@ -8,7 +8,7 @@ The character for pipeline and redirection can be hard to use for fresh people. 
 
 | Bash Shell Character | This Shell Word |
 |:---------------------|----------------:|
-|         |            |       then      |
+|         \|            |       then      |
 |          <           |       from      |
 |          >           |       into      |
 |          ;           |       next      |
