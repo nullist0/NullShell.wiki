@@ -18,7 +18,7 @@ To do this change, it needs to distinguish the filename 'from' and the redirecti
 This mode says that this shell will use bash shell-like character for redirection and pipeline.
 
 2. Custom mode  
-This mode says that this shell will use human-like character for redirection and pipeline.
+This mode says that this shell will use the human-like character for redirection and pipeline.
 
 ## Easy to Extend  
 
@@ -26,3 +26,10 @@ Like bash shell, this shell also needs to be easy to extend.
 
 ## Extend options to existing packages.  
 
+It would be useful to extend the existed command. For example, like below
+```
+ls | grep f
+```
+```
+ls -grep f
+```
